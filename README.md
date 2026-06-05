@@ -11,3 +11,6 @@ Prints the current directory. Example: pwd
 
 ## mkdir
 Creates directories. Example: mkdir project
+
+## touch
+Creates empty files. Example: touch notes.txt
