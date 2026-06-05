@@ -1,2 +1,1 @@
-# NJITPythonAPI
-ls - Lists files and directories in the current location.
+# Linux and Git Command Cheat Sheet
