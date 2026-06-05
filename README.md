@@ -20,3 +20,6 @@ Copies files. Example: cp file.txt backup.txt
 
 ## mv
 Moves or renames files. Example: mv old.txt new.txt
+
+## rm
+Removes files. Example: rm oldfile.txt
