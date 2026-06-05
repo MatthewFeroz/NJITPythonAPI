@@ -17,3 +17,6 @@ Creates empty files. Example: touch notes.txt
 
 ## cp
 Copies files. Example: cp file.txt backup.txt
+
+## mv
+Moves or renames files. Example: mv old.txt new.txt
