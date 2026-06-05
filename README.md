@@ -35,3 +35,6 @@ Creates a Git repository. Example: git init
 
 ## git status
 Shows changed and staged files. Example: git status
+
+## git add
+Stages files for commit. Example: git add README.md
