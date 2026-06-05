@@ -26,3 +26,6 @@ Removes files. Example: rm oldfile.txt
 
 ## cat
 Displays file contents. Example: cat README.md
+
+## grep
+Searches text for patterns. Example: grep main README.md
