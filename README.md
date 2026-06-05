@@ -41,3 +41,6 @@ Stages files for commit. Example: git add README.md
 
 ## git commit
 Saves staged changes. Example: git commit -m message
+
+## git push
+Uploads commits to GitHub. Example: git push origin main
