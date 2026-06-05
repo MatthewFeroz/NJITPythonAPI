@@ -14,3 +14,6 @@ Creates directories. Example: mkdir project
 
 ## touch
 Creates empty files. Example: touch notes.txt
+
+## cp
+Copies files. Example: cp file.txt backup.txt
