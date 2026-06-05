@@ -8,3 +8,6 @@ Changes directories. Example: cd Documents
 
 ## pwd
 Prints the current directory. Example: pwd
+
+## mkdir
+Creates directories. Example: mkdir project
