@@ -32,3 +32,6 @@ Searches text for patterns. Example: grep main README.md
 
 ## git init
 Creates a Git repository. Example: git init
+
+## git status
+Shows changed and staged files. Example: git status
