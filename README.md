@@ -38,3 +38,6 @@ Shows changed and staged files. Example: git status
 
 ## git add
 Stages files for commit. Example: git add README.md
+
+## git commit
+Saves staged changes. Example: git commit -m message
