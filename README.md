@@ -5,3 +5,6 @@ Lists files and directories. Example: ls
 
 ## cd
 Changes directories. Example: cd Documents
+
+## pwd
+Prints the current directory. Example: pwd
