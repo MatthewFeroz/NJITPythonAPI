@@ -2,3 +2,6 @@
 
 ## ls
 Lists files and directories. Example: ls
+
+## cd
+Changes directories. Example: cd Documents
