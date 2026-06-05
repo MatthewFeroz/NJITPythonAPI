@@ -23,3 +23,6 @@ Moves or renames files. Example: mv old.txt new.txt
 
 ## rm
 Removes files. Example: rm oldfile.txt
+
+## cat
+Displays file contents. Example: cat README.md
